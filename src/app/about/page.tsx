@@ -72,6 +72,15 @@ export default function About() {
         </Card>
 
         <div className="stack">
+          <Card title="One OS, many factories">
+            <p style={{ fontSize: 12.5, color: "var(--text-2)", lineHeight: 1.7 }}>
+              Kiln is a general manufacturing operating system, not a paint product. Northline Paints is
+              simply the demo tenant — the same screens would serve a food producer or an assembler with
+              different routing, units and compliance rules. The paint vocabulary is there to make the
+              workflows concrete, not to tie the product to one industry.
+            </p>
+          </Card>
+
           <Card title="Why it is a prototype">
             <p style={{ fontSize: 12.5, color: "var(--text-2)", lineHeight: 1.7 }}>
               An operating system is hard to evaluate from a screenshot and impossible to evaluate

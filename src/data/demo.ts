@@ -12,7 +12,7 @@
 export const brand = {
   product: "Kiln",
   productLine: "Kiln OS",
-  tagline: "The operating system for a paint factory.",
+  tagline: "The operating system for manufacturing.",
   tenant: "Northline Paints",
   tenantMeta: "Demo company · 1 plant · 46 people",
   prototypeNote:
